@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wilken, Saskia": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/WJZ0CV",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.bbr.2024.115063",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001178",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001178",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.49 GB (46 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Raw EEG dataset accompanying a study of neural oscillations that guide action during effect imagery. It contains BrainVision recordings from 13 subject labels (17 recordings, about 16 hours at 1000 Hz) across the tasks swab, swc, swd and swfull. The BIDS conversion is signal-identical to the original Harvard Dataverse replication deposit.",
+  "methods_description": "EEG was recorded with a Brain Products system at a sampling frequency of 1000 Hz in BrainVision format. Markers are provided in events.tsv. Workstation paths and free-text comment blocks were removed from the headers, and recording dates in the marker files were anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "effect imagery"
+    },
+    {
+      "term": "action control"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+    }
+  ],
+  "source_hash": "2fabc7423949330c82d8d31f5dcde7662da870cbc418a65a9735b3134abb50df"
+}
