@@ -1,0 +1,21 @@
+{
+  "Name": "Replication Data for: Neural oscillations guiding action during effect imagery",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Wilken, Saskia"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.7910/DVN/WJZ0CV",
+      "URL": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/WJZ0CV"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.bbr.2024.115063",
+    "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/WJZ0CV"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
