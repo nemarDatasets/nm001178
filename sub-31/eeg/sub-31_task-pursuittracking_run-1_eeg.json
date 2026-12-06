@@ -1,0 +1,20 @@
+{
+  "TaskName": "pursuittracking",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1343.399,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 63,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Run 1 of 3 (upstream _A_B / _A-B): joystick pursuit tracking execution task (part A, 54 trials) and tracking variation (part B).",
+  "ManufacturersModelName": "actiCHamp"
+}

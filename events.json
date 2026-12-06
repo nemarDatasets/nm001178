@@ -1,0 +1,72 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Marker string recorded in the upstream file",
+    "Levels": {
+      "Comment/Buffer Overflow": "not documented upstream",
+      "Comment/USB Error - 11:46:34.725336": "not documented upstream",
+      "Inserted/S 11": "not documented upstream",
+      "Inserted/S208": "not documented upstream",
+      "New Segment/": "BrainVision Recorder segment start marker",
+      "New Segment/LostSamples: 5332": "BrainVision Recorder segment start marker",
+      "New Segment/USB Connected - 11:46:40.452000": "BrainVision Recorder segment start marker",
+      "Stimulus/S  3": "not documented upstream",
+      "Stimulus/S 10": "not documented upstream",
+      "Stimulus/S 11": "not documented upstream",
+      "Stimulus/S 12": "not documented upstream",
+      "Stimulus/S 13": "not documented upstream",
+      "Stimulus/S 20": "not documented upstream",
+      "Stimulus/S 21": "not documented upstream",
+      "Stimulus/S 24": "not documented upstream",
+      "Stimulus/S 30": "not documented upstream",
+      "Stimulus/S 31": "not documented upstream",
+      "Stimulus/S 32": "not documented upstream",
+      "Stimulus/S 34": "not documented upstream",
+      "Stimulus/S 35": "not documented upstream",
+      "Stimulus/S 40": "not documented upstream",
+      "Stimulus/S 41": "not documented upstream",
+      "Stimulus/S 48": "not documented upstream",
+      "Stimulus/S 50": "not documented upstream",
+      "Stimulus/S 51": "not documented upstream",
+      "Stimulus/S 64": "not documented upstream",
+      "Stimulus/S 75": "not documented upstream",
+      "Stimulus/S 76": "not documented upstream",
+      "Stimulus/S 77": "not documented upstream",
+      "Stimulus/S 78": "not documented upstream",
+      "Stimulus/S 88": "not documented upstream",
+      "Stimulus/S 92": "not documented upstream",
+      "Stimulus/S 98": "not documented upstream",
+      "Stimulus/S100": "not documented upstream",
+      "Stimulus/S101": "not documented upstream",
+      "Stimulus/S102": "not documented upstream",
+      "Stimulus/S104": "not documented upstream",
+      "Stimulus/S122": "not documented upstream",
+      "Stimulus/S124": "not documented upstream",
+      "Stimulus/S142": "not documented upstream",
+      "Stimulus/S144": "not documented upstream",
+      "Stimulus/S160": "not documented upstream",
+      "Stimulus/S162": "not documented upstream",
+      "Stimulus/S164": "not documented upstream",
+      "Stimulus/S182": "not documented upstream",
+      "Stimulus/S184": "not documented upstream",
+      "Stimulus/S202": "not documented upstream",
+      "Stimulus/S204": "not documented upstream",
+      "Stimulus/S206": "not documented upstream",
+      "Stimulus/S208": "not documented upstream",
+      "Stimulus/S255": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Sequential integer event ID assigned during BIDS conversion"
+  },
+  "sample": {
+    "Description": "Zero-based sample index"
+  }
+}

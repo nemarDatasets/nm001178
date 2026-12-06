@@ -1,0 +1,20 @@
+{
+  "TaskName": "pursuittracking",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 5354.219,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 59,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Full uninterrupted session spanning execution task (part A), tracking variations (parts B and C), and effect imagery task (part D).",
+  "ManufacturersModelName": "actiCHamp"
+}

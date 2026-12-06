@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.7910/DVN/WJZ0CV` v1.0)
+
+Source deposit: Saskia Wilken, "Replication Data for: Neural oscillations guiding action during effect imagery", Harvard Dataverse v1.0, https://doi.org/10.7910/DVN/WJZ0CV (`CC0-1.0`; 143 files total).
+
+- Converted: all 17 complete raw BrainVision triplets (`51` files `.eeg/.vhdr/.vmrk` across 13 participants `S20`..`S66`) into `sub-20`..`sub-66` under `task-pursuittracking` (`_FULL` -> single file; split recordings `_A_B`/`_A-B`, `_C`, `_D` for `sub-21` and `sub-31` -> `run-1`, `run-2`, `run-3`).
+- Omitted: `90` `.npz` PsychoPy behavioral trajectory archives, `README.txt` (`738 B`), and online pre-screening questionnaire export `data_project_898486_2023_04_28.csv` (`72,854 B`, omitted because it contains browser/session metadata and duplicate `sub_id` rows with conflicting ages/sexes for `S35` and `S40`).
