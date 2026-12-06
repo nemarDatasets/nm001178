@@ -1,9 +1,33 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
+  "description": "Raw EEG dataset accompanying a study of neural oscillations that guide action during effect imagery. It contains BrainVision EEG recordings from 13 participant labels (17 recordings, about 16 hours at 1000 Hz) across the tasks swab, swc, swd and swfull. It is a signal-identical BIDS conversion of the original Harvard Dataverse replication deposit.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz and stored in BrainVision format. Markers are provided in events.tsv. Headers were anonymised by removing workstation paths and impedance comments.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Wilken, Saskia": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "effect imagery"
+    },
+    {
+      "term": "action control"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.7910/DVN/WJZ0CV",
@@ -26,45 +50,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "13.49 GB (46 files)"
+    "13.49 GB (47 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Raw EEG dataset accompanying a study of neural oscillations that guide action during effect imagery. It contains BrainVision recordings from 13 subject labels (17 recordings, about 16 hours at 1000 Hz) across the tasks swab, swc, swd and swfull. The BIDS conversion is signal-identical to the original Harvard Dataverse replication deposit.",
-  "methods_description": "EEG was recorded with a Brain Products system at a sampling frequency of 1000 Hz in BrainVision format. Markers are provided in events.tsv. Workstation paths and free-text comment blocks were removed from the headers, and recording dates in the marker files were anonymised.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "neural oscillations"
-    },
-    {
-      "term": "effect imagery"
-    },
-    {
-      "term": "action control"
-    },
-    {
-      "term": "Imagination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
-    }
-  ],
-  "source_hash": "2fabc7423949330c82d8d31f5dcde7662da870cbc418a65a9735b3134abb50df"
+  "source_hash": "820107eab46134ae24c0f5c907124fb0e443e8280fc066a79ea19d3aeae93413"
 }
