@@ -1,19 +1,42 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0.",
+    "LongName": "Event sample"
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event.",
+    "LongName": "Event marker value",
+    "Levels": {
+      "1": "Comment/USB Error - 11:46:34.725336",
+      "2": "New Segment/USB Connected - 11:46:40.452000",
+      "3": "Stimulus/S 10",
+      "4": "Stimulus/S 11",
+      "5": "Stimulus/S 12",
+      "6": "Stimulus/S 13",
+      "7": "Stimulus/S 30",
+      "8": "Stimulus/S 31",
+      "9": "Stimulus/S 35",
+      "10": "Stimulus/S 50",
+      "11": "Stimulus/S 51",
+      "12": "Stimulus/S101",
+      "13": "Stimulus/S142",
+      "14": "Stimulus/S144",
+      "15": "Stimulus/S206",
+      "16": "Stimulus/S255"
     }
+  },
+  "trial_type": {
+    "Description": "The type, category, or name of the event.",
+    "LongName": "Event category"
+  }
 }
