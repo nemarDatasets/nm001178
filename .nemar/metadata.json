@@ -1,17 +1,24 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "description": "Raw EEG dataset accompanying a study of neural oscillations that guide action during effect imagery. It contains BrainVision EEG recordings from 13 participant labels (17 recordings, about 16 hours at 1000 Hz) across the tasks swab, swc, swd and swfull. It is a signal-identical BIDS conversion of the original Harvard Dataverse replication deposit.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz and stored in BrainVision format. Markers are provided in events.tsv. Headers were anonymised by removing workstation paths and impedance comments.",
+  "description": "Raw 63-channel scalp EEG recordings from 13 adults performing joystick pursuit tracking and motor-effect imagery tasks. Recordings were sampled at 1000 Hz and stored in BrainVision format. The dataset is a BIDS-formatted subset of a Harvard Dataverse release (13 participants, 17 recordings) accompanying a study that analyzed 37 participants (46 recruited); only the 13-participant subset of those analyzed is included here.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp Ag/AgCl cap (63 channels, online reference FCz). Participants completed an execution task, two tracking variations, and a motor-effect imagery task using a sine/cosine joystick pursuit tracking paradigm. Recordings were either a single continuous file or split into three runs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Wilken, Saskia": {}
+    "Wilken, Saskia": {},
+    "Saskia Wilken": {}
   },
   "keywords": [
     {
       "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "pursuit tracking"
     },
     {
       "term": "neural oscillations"
@@ -20,12 +27,13 @@
       "term": "effect imagery"
     },
     {
-      "term": "action control"
+      "term": "joystick"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "action effects"
+    },
+    {
+      "term": "motor control"
     }
   ],
   "related_identifiers": [
@@ -56,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "13.49 GB (47 files)"
+    "13.49 GB (76 files)"
   ],
   "formats": [
     ".eeg",
@@ -68,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "820107eab46134ae24c0f5c907124fb0e443e8280fc066a79ea19d3aeae93413"
+  "source_hash": "d3dd52f612e894f4d84578d5ef225b5782bd80e08baf6ddddcc859b896254796"
 }
