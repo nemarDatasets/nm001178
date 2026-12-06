@@ -1,16 +1,14 @@
+1.0.4 2026-12-06
+  - Retype ocular channels LO1, LO2, SO2, IO2 to EOG across all 17 *_channels.tsv (EEGChannelCount=59, EOGChannelCount=4 in *_eeg.json), clarify multi-segment pause/resume New Segment markers, elapsed offsets, and OSF link in README, restore 1.0.2 CHANGES entry, and refresh NeuralReport QC.
+
 1.0.3 2026-12-06
   - Unify upstream _FULL/_A_B/_C/_D tokens under protocol label task-pursuittracking (with run-1..3 for split sessions on sub-21 and sub-31), align Authors to Dataverse creator ['Saskia Wilken'], add FCz EEGReference, truthful root events.json, sourcedata/README, verbatim Cologne/Hagen EthicsApprovals (10.1016/j.bbr.2024.115063), and NeuralReport QC.
 
 1.0.2 2026-12-06
+  - Populate initial per-recording event metadata sidecars (superseded by root events.json in 1.0.3).
 
 1.0.1 2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+  - Normalized SourceDatasets DOI and updated initial metadata.
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of Replication Data for: Neural oscillations guiding action during effect imagery (DOI 10.7910/DVN/WJZ0CV): recordings converted with signal samples preserved unchanged.
+  - Initial BIDS conversion of Replication Data for: Neural oscillations guiding action during effect imagery (DOI 10.7910/DVN/WJZ0CV) with signal samples preserved unchanged.
