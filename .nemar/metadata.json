@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "description": "Raw 63-channel scalp EEG recordings from 13 adults performing joystick pursuit tracking and motor-effect imagery tasks. Recordings were sampled at 1000 Hz and stored in BrainVision format. The dataset is a BIDS-formatted subset of a Harvard Dataverse release (13 participants, 17 recordings) accompanying a study that analyzed 37 participants (46 recruited); only the 13-participant subset of those analyzed is included here.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp Ag/AgCl cap (63 channels, online reference FCz). Participants completed an execution task, two tracking variations, and a motor-effect imagery task using a sine/cosine joystick pursuit tracking paradigm. Recordings were either a single continuous file or split into three runs.",
+  "description": "Raw continuous BrainVision EEG recordings (1000 Hz, 59 scalp channels plus 4 EOG channels) from 13 adults performing joystick pursuit tracking and motor-effect imagery. The paradigm comprises an execution task, two tracking variations, and an imagery task. The dataset supports analysis of neural oscillations guiding action during effect imagery. It is a BIDS conversion of a Harvard Dataverse release and contains a subset of the participants (13 of the 37 adults analyzed in the associated publication).",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system using a 60-electrode equidistant Ag/AgCl cap (online reference FCz) and 4 EOG channels (LO1, LO2, SO2, IO2). Participants performed a two-segment sine/cosine joystick pursuit tracking paradigm with four parts: execution (54 trials), two tracking variations (114 trials), and motor-effect imagery (100 trials).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,22 +18,16 @@
       "term": "motor imagery"
     },
     {
-      "term": "pursuit tracking"
-    },
-    {
       "term": "neural oscillations"
     },
     {
-      "term": "effect imagery"
+      "term": "pursuit tracking"
     },
     {
       "term": "joystick"
     },
     {
-      "term": "action effects"
-    },
-    {
-      "term": "motor control"
+      "term": "action effect imagery"
     }
   ],
   "related_identifiers": [
@@ -76,5 +70,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d3dd52f612e894f4d84578d5ef225b5782bd80e08baf6ddddcc859b896254796"
+  "source_hash": "ce27b02df7ced3b9d846a07dd57238b4242582be22c9d8f3a1ba0fc6e7551248"
 }
