@@ -1,6 +1,6 @@
 # Replication Data for: Neural oscillations guiding action during effect imagery
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. The upstream files are available from the Harvard Dataverse record cited below.
 
 ## Dataset overview
 
@@ -11,12 +11,17 @@ Raw continuous BrainVision recordings (`DatasetType: "raw"`, `1000.0 Hz`, `59` s
 
 Total duration across all 17 `.eeg` recordings is `15.96 hours` (`15.961083 h`) measured directly from the BrainVision headers.
 
+## Source
+
+- Dataset record: https://doi.org/10.7910/DVN/WJZ0CV (DOI `10.7910/DVN/WJZ0CV`, version 1.0)
+- Article: https://doi.org/10.1016/j.bbr.2024.115063
+
 ## Task and run label mapping
 
 - `task-pursuittracking`: Two-segment sine/cosine joystick pursuit tracking paradigm (Wilken et al., 2024, Section 2.2) comprising four sequential parts: execution task (`A`, 54 trials), two tracking variations (`B` and `C`, 114 trials), and motor-effect imagery task (`D`, 100 trials: 60 imagery, 30 check, 10 maintenance).
 - For 11 participants (`sub-20, 22, 23, 26, 28, 30, 32, 35, 40, 42, 66`), upstream `_SW_SXX_FULL` stores parts `A`–`D` in a single BrainVision file (`sub-XX_task-pursuittracking_eeg.*`). For `sub-21` and `sub-31`, the session was saved in three sequential files mapped to `run-1` (upstream `_A_B` / `_A-B`), `run-2` (upstream `_C`), and `run-3` (upstream `_D`). Several recordings contain multiple BrainVision Recorder pause/resume `New Segment` markers (e.g., `98` `New Segment` markers in `sub-32`, and `43`, `20`, and `50` in `sub-31` `run-1`..`run-3`, including one `New Segment/LostSamples: 5332` marker in `sub-31` `run-3`, plus hardware comment `New Segment/USB Connected - 11:46:40.452000` in `sub-21` `run-2`). Because neither `README.txt` nor the paper provides a numeric lookup table for the `Stimulus/S*` trigger codes in `.vmrk`, those levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event ID).
 
-## Participant count and omitted files (`sourcedata/README`)
+## Participant count and omitted files
 
 Participant count: Wilken et al. (2024) recruited 46 adults and analyzed 37 adults (18 females, ages 20-36 years), whereas Harvard Dataverse DVN/WJZ0CV v1.0 contains raw BrainVision (.eeg/.vhdr/.vmrk) recordings for 13 participants (sub-20..sub-66, 17 recordings). The companion online pre-screening CSV (`data_project_898486_2023_04_28.csv`, `72.9 KB`) contains browser/timestamp strings and duplicate `sub_id` entries with conflicting ages/sexes for `S35` and `S40`, so no per-subject questionnaire rows were merged into `participants.tsv`. Also omitted are `90` `.npz` behavioral trajectory files and `README.txt` (`738 B`).
 
@@ -26,7 +31,7 @@ Signals were recorded at `1000.0 Hz` (`50 Hz` mains, online reference `FCz`) wit
 
 ## Quality-control derivatives
 
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data. The report was run on 2026-12-05, before the task labels were unified and the four ocular channels were retyped to EOG; the 17 `.eeg` files are byte-identical between that run and this version.
 
 ## Licence and ethics approvals
 
