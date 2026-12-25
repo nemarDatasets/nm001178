@@ -1,5 +1,7 @@
 # Replication Data for: Neural oscillations guiding action during effect imagery
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Dataset overview
 
 Raw continuous BrainVision recordings (`DatasetType: "raw"`, `1000.0 Hz`, `59` scalp EEG channels from a 60-electrode equidistant cap [`FCz` online reference not stored] plus `4` ocular EOG channels `LO1`, `LO2`, `SO2`, `IO2`) from 13 adult participants (`17` recordings, `task-pursuittracking`) performing joystick pursuit tracking and motor-effect imagery:

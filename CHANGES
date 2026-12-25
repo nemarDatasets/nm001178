@@ -1,4 +1,5 @@
 1.0.4 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Retype ocular channels LO1, LO2, SO2, IO2 to EOG across all 17 *_channels.tsv (EEGChannelCount=59, EOGChannelCount=4 in *_eeg.json), clarify multi-segment pause/resume New Segment markers, elapsed offsets, and OSF link in README, restore 1.0.2 CHANGES entry, and refresh NeuralReport QC.
 
 1.0.3 2026-12-06
