@@ -3,7 +3,7 @@ Fp1	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 Fz	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 F3	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 F7	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
-LO1	EOG	uV	0.0	500.0	ElectroOculoGram	1000.0	good	n/a
+LO1	EOG	uV	0.0	500.0	ElectroOculoGram	1000.0	bad	flagged bad channel per reviewer check
 FC5	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 FC1	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 C3	EEG	uV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a

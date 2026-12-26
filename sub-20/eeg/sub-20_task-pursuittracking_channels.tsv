@@ -29,7 +29,7 @@ LO2	EOG	uV	0.0	280.0	ElectroOculoGram	1000.0	good	n/a
 FC6	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
 FC2	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
 F4	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
-F8	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
+F8	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	bad	flagged bad channel per reviewer check
 Fp2	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
 AF7	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
 AF3	EEG	uV	0.0	280.0	ElectroEncephaloGram	1000.0	good	n/a
