@@ -15,7 +15,6 @@
       "Inserted/S208": "not documented upstream",
       "New Segment/": "BrainVision Recorder segment start marker",
       "New Segment/LostSamples: 5332": "BrainVision Recorder segment start marker",
-      "New Segment/USB Connected - 11:46:40.452000": "BrainVision Recorder segment start marker",
       "Stimulus/S  3": "not documented upstream",
       "Stimulus/S 10": "not documented upstream",
       "Stimulus/S 11": "not documented upstream",
@@ -60,7 +59,8 @@
       "Stimulus/S206": "not documented upstream",
       "Stimulus/S208": "not documented upstream",
       "Stimulus/S255": "not documented upstream",
-      "Comment/USB Error": "USB error comment marker (timestamp removed)"
+      "Comment/USB Error": "USB error comment marker (timestamp removed)",
+      "New Segment/USB Connected": "USB reconnected segment marker (timestamp removed)"
     }
   },
   "value": {
