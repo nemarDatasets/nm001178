@@ -11,7 +11,6 @@
     "Description": "Marker string recorded in the upstream file",
     "Levels": {
       "Comment/Buffer Overflow": "not documented upstream",
-      "Comment/USB Error - 11:46:34.725336": "not documented upstream",
       "Inserted/S 11": "not documented upstream",
       "Inserted/S208": "not documented upstream",
       "New Segment/": "BrainVision Recorder segment start marker",
@@ -60,7 +59,8 @@
       "Stimulus/S204": "not documented upstream",
       "Stimulus/S206": "not documented upstream",
       "Stimulus/S208": "not documented upstream",
-      "Stimulus/S255": "not documented upstream"
+      "Stimulus/S255": "not documented upstream",
+      "Comment/USB Error": "USB error comment marker (timestamp removed)"
     }
   },
   "value": {
