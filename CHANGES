@@ -1,4 +1,5 @@
 1.0.5 2026-12-25
+  - Normalized events.tsv value labels to match trial_type consistently across subjects, scrubbed wall-clock timestamps from USB markers (Comment/USB Error, New Segment/USB Connected), and updated events.json Levels.
 	- Restore the quality-control report as a regular Git file: report.html pointed to an object that was never stored. The report and summary are the matching pair from the 2026-12-05 run on byte-identical .eeg files.
 	- Add .gitattributes and the CC0-1.0 LICENSE file, add a Source section to README, and remove README wording about the removed sourcedata/ folder.
 
