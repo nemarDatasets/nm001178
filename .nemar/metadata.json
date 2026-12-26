@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "description": "Raw continuous EEG recordings from 13 adults (17 recordings) performing joystick pursuit tracking and motor-effect imagery tasks. Data were recorded at 1000 Hz with a 60-electrode equidistant cap (59 scalp channels) plus four ocular EOG channels. The dataset is a BIDS-converted copy of the Harvard Dataverse replication data accompanying a study of neural oscillations guiding action during effect imagery. The original study analyzed 37 participants; this release contains raw recordings for only 13 of them.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system using an Ag/AgCl cap (59 scalp channels plus 4 EOG channels, online reference FCz). Participants completed a joystick pursuit tracking paradigm with four parts: an execution task, two tracking variations, and a motor-effect imagery task.",
+  "description": "Raw EEG recordings (59 scalp channels from a 60-electrode equidistant cap, FCz online reference not stored, plus 4 EOG channels) from 13 adults performing joystick pursuit tracking and motor-effect imagery. The 13 participants are a subset of the 37 participants analyzed in the associated article. The paradigm includes an execution task, two tracking variations, and an imagery task, and was used to study neural oscillations guiding action during effect imagery. The data are a BIDS conversion of the Harvard Dataverse replication release accompanying the 2024 Behavioural Brain Research article.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system using an equidistant 60-electrode Ag/AgCl cap (FCz online reference) plus four EOG channels (LO1, LO2, SO2, IO2). Participants performed a two-segment sine/cosine joystick pursuit tracking paradigm with four parts: execution (54 trials), two tracking variations (114 trials), and motor-effect imagery (100 trials).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,6 +24,9 @@
       "term": "pursuit tracking"
     },
     {
+      "term": "joystick"
+    },
+    {
       "term": "action effect imagery"
     },
     {
@@ -32,14 +35,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Imagination",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "joystick tracking"
-    },
-    {
-      "term": "sensorimotor control"
+      "term": "Psychomotor Performance",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011597"
     }
   ],
   "related_identifiers": [
@@ -82,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ed684c9efcdc81703cef91f7221f821d157c8f9c72cf4b5c354a3dbedd0eb16e"
+  "source_hash": "89f729fe8bc871d3ef2a66e7144ac0291604cf9a25333ccdb1e9e5286b869a7b"
 }
