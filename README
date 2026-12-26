@@ -42,3 +42,5 @@ Signals were recorded at `1000.0 Hz` (`50 Hz` mains, online reference `FCz`) wit
 ## Channel counts
 
 Recordings contain 63 channels per recording (see each recording's `*_channels.tsv`).
+
+Note: recordings have 63 or 67 channels depending on the subject.

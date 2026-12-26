@@ -13,7 +13,6 @@
   "EOGChannelCount": 4,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 4,
   "TriggerChannelCount": 0,
   "TaskDescription": "Full uninterrupted session spanning execution task (part A), tracking variations (parts B and C), and effect imagery task (part D).",
   "ManufacturersModelName": "actiCHamp",
