@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "description": "Raw continuous EEG recorded from 13 adults performing joystick pursuit tracking and motor-effect imagery tasks (17 recordings). The associated paper (Wilken et al., 2024) recruited 46 adults and analyzed 37, whereas the Harvard Dataverse replication release contains raw BrainVision recordings for 13 participants. Recordings used a 60-electrode equidistant cap (59 scalp EEG channels plus 4 EOG channels) sampled at 1000 Hz. The dataset is a BIDS-converted copy of the Harvard Dataverse replication data for a study of neural oscillations guiding action during effect imagery.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp Ag/AgCl cap (59 scalp channels, 4 EOG channels, FCz online reference). The paradigm was a two-segment sine/cosine joystick pursuit tracking task with four parts: execution (54 trials), two tracking variations (114 trials), and motor-effect imagery (100 trials).",
+  "description": "Raw continuous EEG recordings from 13 adults (17 recordings, about 16 hours) performing joystick pursuit tracking and motor-effect imagery tasks. Data were recorded at 1000 Hz with 59 scalp EEG channels and 4 EOG channels (63 channels in total). This is a BIDS-converted copy of the Harvard Dataverse replication data for the study 'Neural oscillations guiding action during effects imagery'. It covers only 13 of the 37 participants analyzed in the associated paper (46 recruited).",
+  "methods_description": "Signals were recorded at 1000 Hz with a Brain Products actiCHamp Ag/AgCl 60-electrode equidistant cap (FCz online reference) plus 4 EOG channels (LO1, LO2, SO2, IO2). The paradigm was a two-segment sine/cosine joystick pursuit tracking task with four parts: execution (54 trials), two tracking variations (114 trials), and motor-effect imagery (100 trials).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "pursuit tracking"
     },
     {
-      "term": "effect imagery"
+      "term": "joystick"
     },
     {
-      "term": "joystick"
+      "term": "action effect imagery"
     }
   ],
   "related_identifiers": [
@@ -39,7 +39,7 @@
     {
       "identifier": "10.1016/j.bbr.2024.115063",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001178",
@@ -70,5 +70,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8a46af02278e6e9f94ae5fb40b3b500cd564d27bcf410d9f36b8034dc3aa2867"
+  "source_hash": "aba9ddb347e89ea7c8c663b0426af6af31a2371f1bb36537f0830e65324c4e89"
 }
