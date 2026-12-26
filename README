@@ -37,3 +37,8 @@ Signals were recorded at `1000.0 Hz` (`50 Hz` mains, online reference `FCz`) wit
 
 - Licence: `CC0-1.0` (matching Harvard Dataverse `10.7910/DVN/WJZ0CV` v1.0).
 - Ethics approval (from Wilken et al., 2024, https://doi.org/10.1016/j.bbr.2024.115063, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The study was conducted in accordance with the Declaration of Helsinki and was approved by the ethics committee of the German Sport University Cologne (proposal number 128/2019) and was also approved by the ethics committee of the University of Hagen."
+
+
+## Channel counts
+
+Recordings contain 63 or 67 channels per recording (see each recording's `*_channels.tsv`).
