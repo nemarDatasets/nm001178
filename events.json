@@ -64,7 +64,7 @@
     }
   },
   "value": {
-    "Description": "Sequential integer event ID assigned during BIDS conversion"
+    "Description": "Marker string recorded in the upstream file; repeats trial_type"
   },
   "sample": {
     "Description": "Zero-based sample index"

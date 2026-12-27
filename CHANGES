@@ -1,4 +1,5 @@
 1.0.6 2026-12-27
+  - events.json: corrected the description of the value column.
   - README: corrected the sentence on the event values and the date of the quality report. No recording, channel or event file changed.
   - Renamed README to README.md and clarified that the opening note documents the 2026-12-25 removal of sourcedata/ (no recording, channel, or event file changed).
 
