@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Replication Data for: Neur
 - **Total Recording Duration**: 15.9611 hours
 - **Sampling Frequencies (Hz)**: 1000.0
 - **Channel Counts**: {'min': 63, 'max': 63, 'median': 63.0, 'unique': [63]}
-- **Bad Channel Fraction**: 0.0009
+- **Bad Channel Fraction**: 0.0019
