@@ -19,7 +19,7 @@ Total duration across all 17 `.eeg` recordings is `15.96 hours` (`15.961083 h`) 
 ## Task and run label mapping
 
 - `task-pursuittracking`: Two-segment sine/cosine joystick pursuit tracking paradigm (Wilken et al., 2024, Section 2.2) comprising four sequential parts: execution task (`A`, 54 trials), two tracking variations (`B` and `C`, 114 trials), and motor-effect imagery task (`D`, 100 trials: 60 imagery, 30 check, 10 maintenance).
-- For 11 participants (`sub-20, 22, 23, 26, 28, 30, 32, 35, 40, 42, 66`), upstream `_SW_SXX_FULL` stores parts `A`–`D` in a single BrainVision file (`sub-XX_task-pursuittracking_eeg.*`). For `sub-21` and `sub-31`, the session was saved in three sequential files mapped to `run-1` (upstream `_A_B` / `_A-B`), `run-2` (upstream `_C`), and `run-3` (upstream `_D`). Several recordings contain multiple BrainVision Recorder pause/resume `New Segment` markers (e.g., `98` `New Segment` markers in `sub-32`, and `43`, `20`, and `50` in `sub-31` `run-1`..`run-3`, including one `New Segment/LostSamples: 5332` marker in `sub-31` `run-3`, plus hardware comment `New Segment/USB Connected (timestamp removed in this NEMAR copy)` in `sub-21` `run-2`). Because neither `README.txt` nor the paper provides a numeric lookup table for the `Stimulus/S*` trigger codes in `.vmrk`, those levels are marked `'not documented upstream'` in root `events.json` (`value: normalized to match trial_type consistently across all subjects (original BrainVision marker strings preserved in trial_type).
+- For 11 participants (`sub-20, 22, 23, 26, 28, 30, 32, 35, 40, 42, 66`), upstream `_SW_SXX_FULL` stores parts `A`–`D` in a single BrainVision file (`sub-XX_task-pursuittracking_eeg.*`). For `sub-21` and `sub-31`, the session was saved in three sequential files mapped to `run-1` (upstream `_A_B` / `_A-B`), `run-2` (upstream `_C`), and `run-3` (upstream `_D`). Several recordings contain multiple BrainVision Recorder pause/resume `New Segment` markers (e.g., `98` `New Segment` markers in `sub-32`, and `43`, `20`, and `50` in `sub-31` `run-1`..`run-3`, including one `New Segment/LostSamples: 5332` marker in `sub-31` `run-3`, plus hardware comment `New Segment/USB Connected (timestamp removed in this NEMAR copy)` in `sub-21` `run-2`). Because neither `README.txt` nor the paper provides a numeric lookup table for the `Stimulus/S*` trigger codes in `.vmrk`, those levels are marked `'not documented upstream'` in root `events.json`. In the `*_events.tsv` files, `trial_type` holds the original BrainVision marker text (for example `Stimulus/S 10`), and `value` repeats the same text in every row.
 
 ## Participant count and omitted files
 
@@ -31,7 +31,7 @@ Signals were recorded at `1000.0 Hz` (`50 Hz` mains, online reference `FCz`) wit
 
 ## Quality-control derivatives
 
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data. The report was run on 2026-12-05, before the task labels were unified and the four ocular channels were retyped to EOG; the 17 `.eeg` files are byte-identical between that run and this version.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data. The current report was generated on 2026-12-27 from all 17 recordings.
 
 ## Licence and ethics approvals
 
