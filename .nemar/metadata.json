@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Replication Data for: Neural oscillations guiding action during effect imagery",
-  "description": "Raw 59-channel EEG recordings with 4 EOG channels from 13 adults performing joystick pursuit tracking and motor-effect imagery. The dataset is a BIDS conversion of the Harvard Dataverse replication data for a study of neural oscillations guiding action during effect imagery. It comprises 17 recordings (about 16 hours) covering execution, tracking variations, and imagery tasks.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system using a 60-electrode equidistant Ag/AgCl cap (online reference FCz) plus four EOG channels. Participants performed a two-segment sine/cosine joystick pursuit tracking paradigm with four parts: execution (54 trials), two tracking variations (114 trials), and a motor-effect imagery task (100 trials).",
+  "description": "Raw 60-electrode EEG recordings with ocular EOG channels from 13 adults performing a joystick pursuit-tracking task and motor-effect imagery. The dataset is a BIDS conversion of the Harvard Dataverse replication data accompanying a study of neural oscillations guiding action during effect imagery. It comprises 17 continuous BrainVision recordings (about 16 hours in total) covering execution, tracking variations, and imagery task parts.",
+  "methods_description": "EEG was recorded at 1000 Hz with a Brain Products actiCHamp system using an equidistant 60-electrode Ag/AgCl cap (59 scalp channels, FCz online reference) plus 4 EOG channels. Participants performed a sine/cosine joystick pursuit tracking paradigm with four parts: execution, two tracking variations, and a motor-effect imagery task.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,11 +12,6 @@
   "keywords": [
     {
       "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "motor imagery"
@@ -31,7 +26,10 @@
       "term": "joystick"
     },
     {
-      "term": "effect imagery"
+      "term": "action effects"
+    },
+    {
+      "term": "Imagery, Psychotherapy"
     }
   ],
   "related_identifiers": [
@@ -62,7 +60,7 @@
     "eeg"
   ],
   "sizes": [
-    "13.49 GB (76 files)"
+    "13.49 GB (46 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "57aa367a086f4474455ac0a8ccce85233fdea9feaaf4b2dc7b713cc60c22ff8c"
+  "source_hash": "b0851a4171e4fbb8db36af9127d4db96a19ca39f95befe8f7c0ea95f5ddc7d9b"
 }
