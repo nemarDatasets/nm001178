@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001178-blue)](https://doi.org/10.82901/nemar.nm001178)
+
 # Replication Data for: Neural oscillations guiding action during effect imagery
 
 The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. The upstream files are available from the Harvard Dataverse record cited below.
