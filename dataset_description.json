@@ -21,5 +21,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The study was conducted in accordance with the Declaration of Helsinki and was approved by the ethics committee of the German Sport University Cologne (proposal number 128/2019) and was also approved by the ethics committee of the University of Hagen."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001178"
 }
